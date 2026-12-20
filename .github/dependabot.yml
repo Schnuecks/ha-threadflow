@@ -1,0 +1,17 @@
+# Dependabot: proposes updates of the GitHub Actions used here as pull requests. The cooldown only
+# proposes versions that are a week old. The ThreadFlow version itself follows through bump.yml.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+    commit-message:
+      prefix: "CI"
