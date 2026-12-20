@@ -37,6 +37,10 @@ test suite, the app linter and a container security scan.
 
 Problems and ideas go to the [ThreadFlow issues](https://github.com/Schnuecks/threadflow/issues).
 
+If ThreadFlow helps you, you can buy me a coffee on Ko-fi.
+
+<a href="https://ko-fi.com/schnuecks"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi"></a>
+
 ## License
 
 [AGPL-3.0](LICENSE)
