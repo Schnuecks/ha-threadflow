@@ -1,0 +1,39 @@
+name: ThreadFlow
+version: "1.0.0"
+slug: threadflow
+description: 3D view and management of your Thread network
+url: https://github.com/Schnuecks/threadflow
+arch:
+  - amd64
+  - aarch64
+init: false
+ingress: true
+ingress_port: 8080
+panel_icon: mdi:graph-outline
+panel_title: ThreadFlow
+homeassistant_api: true
+options:
+  read_only: false
+  language: en
+  auto_revive: false
+  firmware_check: true
+  firmware_beta: true
+  notify_level: warning
+schema:
+  matter_server_url: url?
+  otbr_url: url?
+  read_only: bool
+  language: list(en|de)
+  diag_refresh_seconds: int(60,3600)?
+  auto_revive: bool
+  firmware_check: bool
+  firmware_beta: bool
+  notify_level: list(warning|critical)
+  ntfy_url: url?
+  ntfy_token: password?
+  pushover_token: password?
+  pushover_user: password?
+  webhook_url: url?
+  mqtt_url: str?
+  mqtt_user: str?
+  mqtt_password: password?

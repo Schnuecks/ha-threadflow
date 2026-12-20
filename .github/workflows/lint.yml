@@ -1,0 +1,20 @@
+# Checks the app configuration with the Home Assistant app linter
+name: Lint
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: frenck/action-addon-linter@v2
+        with:
+          path: ./threadflow
